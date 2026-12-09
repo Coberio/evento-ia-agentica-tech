@@ -239,7 +239,7 @@ function AboutForo() {
         <div className="reasons-grid">
           {[
             ['01', 'Liderazgo de criterio, no de caseta', 'La única plataforma en España donde el equipo técnico de vuestra compañía aporta criterio en mesa editorial — no en una charla comercial. La audiencia se lo toma en serio precisamente por la regla de la casa: nada de pitches.'],
-            ['02', 'Conversación con los compradores reales', '150 profesionales del ecosistema asegurador con presupuesto IA en 2026. Mesa, roundtable y networking, no stand. Cinco a diez conversaciones reales con quienes deciden valen más que cien leads sin cualificar.'],
+            ['02', 'Conversación con los compradores reales', '150 profesionales del ecosistema asegurador con presupuesto IA en 2027. Mesa, roundtable y networking, no stand. Cinco a diez conversaciones reales con quienes deciden valen más que cien leads sin cualificar.'],
             ['03', 'Aportación editorial al programa', 'Un perfil técnico de vuestra compañía interviene en mesa o panel del foro, validado por el comité de programa. Reconocimiento como referente, no como sponsor. (Nivel Impulsora.)'],
             ['04', 'Inteligencia de mercado fuera de RFP', 'Lo que se escucha en una roundtable Chatham House con CIOs y Directores de Suscripción no aparece en ningún RFP. Feedback real sobre fricciones de adopción, exigencias del regulador y prioridades del comité de inversión.'],
             ['05', 'Co-posicionamiento en contexto editorial', 'Vuestra marca aparece junto a las tecnologías que el sector toma en serio. La diferenciación no se construye en una caseta: se construye en el contexto editorial donde se debate qué adopta el sector en 2026–2027.'],
@@ -340,7 +340,7 @@ function ContrastBlock() {
             <h4 style={{ fontFamily: 'var(--ff-body)', fontWeight: 600, fontSize: 15, color: 'var(--accent)', marginBottom: 24, letterSpacing: '0.05em', textTransform: 'uppercase' }}>Lo que recibes a cambio</h4>
             <ul className="threat-list pro">
               <li>Mesa o panel editorial validado por el comité técnico</li>
-              <li>150 C-level con presupuesto IA 2026 confirmado</li>
+              <li>150 C-level con presupuesto IA 2027 confirmado</li>
               <li>Roundtable privada con 8–12 buyers + peers</li>
               <li>Introducciones 1:1 facilitadas según ICP (post-evento, opt-in)</li>
               <li>Inteligencia de mercado fuera de RFP</li>
@@ -543,7 +543,7 @@ function Audience() {
             </ul>
           </div>
           <div className="audience-card">
-            <h3>Sectores con presupuesto IA 2026</h3>
+            <h3>Sectores con presupuesto IA 2027</h3>
             <ul className="audience-list" role="list">
               <li>Bancos con actividad aseguradora (filiales, OBSV, neobancos)</li>
               <li>Compañías aseguradoras de vida y no vida</li>
