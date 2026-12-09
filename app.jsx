@@ -77,7 +77,7 @@ function Nav({ vertical }) {
   return (
     <>
       <div className="urgency-strip">
-        Plazas de participación muy limitadas · <strong>Edición inaugural · diciembre 2026</strong> · Auditorio El Beatriz, Madrid
+        Plazas de participación muy limitadas · <strong>Edición inaugural · martes 16 de febrero de 2027</strong> · Auditorio El Beatriz, Madrid
       </div>
       <nav className={`nav ${scrolled ? 'scrolled' : ''}`} aria-label="Navegación principal">
         <div className="nav-inner">
@@ -101,7 +101,7 @@ function Nav({ vertical }) {
 
 // ---------- Hero ----------
 function Hero({ vertical }) {
-  const diff = useCountdown('2026-12-01T09:00:00+01:00');
+  const diff = useCountdown('2027-02-16T09:00:00+01:00');
   return (
     <section className="hero" id="top">
       <div className="hero-grid"></div>
@@ -120,7 +120,7 @@ function Hero({ vertical }) {
             <div className="hero-meta">
               <div>
                 <span className="label">Fecha</span>
-                <span className="value">Diciembre 2026</span>
+                <span className="value">16 Febrero 2027</span>
               </div>
               <div>
                 <span className="label">Lugar</span>
@@ -484,7 +484,7 @@ function Agenda() {
     <section className="section" id="agenda" ref={ref}>
       <div className={`container reveal ${inView ? 'in-view' : ''}`}>
         <div className="section-header">
-          <span className="eyebrow">Agenda · diciembre 2026 · 09:00–15:30</span>
+          <span className="eyebrow">Agenda · martes 16 de febrero de 2027 · 09:00–15:30</span>
           <h2>Tres bloques. Tres perspectivas. Un ecosistema.</h2>
           <p className="lead">Presentaciones de 15 minutos seguidas de Fireside Talk con micrófono abierto y Chatham House tras cada bloque. Sin pitches, sin slides de ventas — solo conversación real entre quienes deciden.</p>
         </div>
@@ -821,7 +821,7 @@ function Footer({ vertical }) {
               <span>IA Agéntica</span>
             </a>
             <p style={{ fontSize: 13, color: 'var(--ink-3)', maxWidth: 320, marginTop: 16 }}>
-              El primer foro de IA Agéntica para proveedores tecnológicos del sector asegurador en España. diciembre de 2026, Auditorio El Beatriz Madrid.
+              El primer foro de IA Agéntica para proveedores tecnológicos del sector asegurador en España. Martes 16 de febrero de 2027, Auditorio El Beatriz Madrid.
             </p>
           </div>
           <div>
@@ -850,7 +850,7 @@ function Footer({ vertical }) {
         <div className="footer-bottom">
           <div>© 2026 COBERIO, S.L. · SegurosIA · Todos los derechos reservados</div>
           <div style={{ fontFamily: 'var(--ff-mono)', fontSize: 11, letterSpacing: '0.1em', textTransform: 'uppercase', color: 'var(--ink-3)' }}>
-            Sponsorship {vertical.label} · Edición I · 2026
+            Sponsorship {vertical.label} · Edición I · 2027
           </div>
         </div>
       </div>
