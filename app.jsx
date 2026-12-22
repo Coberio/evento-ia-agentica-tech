@@ -366,7 +366,7 @@ function Video() {
         </div>
         <div className="video-frame">
           <iframe
-            src="https://www.youtube-nocookie.com/embed/OOfGBCzqW88?rel=0&modestbranding=1"
+            src="https://www.youtube-nocookie.com/embed/R2Nsmns3vaE?rel=0&modestbranding=1"
             title="Recorrido por el Auditorio El Beatriz"
             frameBorder="0"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
